@@ -13,6 +13,7 @@ router.post("/", (req, res) => {
     res.send(201).json(newRecipe);
 })
 
+
 router.delete("/:id", (req, res) => {
     const index = mock_rezepte.findIndex((i) => i.id === req.params.id);
 
